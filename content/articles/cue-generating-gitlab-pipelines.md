@@ -16,3 +16,6 @@ configurations. It enables us to generate and validate YAML files for configurin
 A copy of CUE is a single executable file. CUE Labs provides
 [versions for Linux, macOS and Microsoft Windows](https://cue.dev/docs/installing-cue/) as well as
 [container images](https://cue.dev/docs/installing-cue/#containers).
+
+> The project also provides a
+> [Visual Studio Code extension](https://marketplace.visualstudio.com/items?itemName=cuelangorg.vscode-cue) for CUE.
