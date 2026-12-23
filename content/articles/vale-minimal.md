@@ -1,6 +1,6 @@
 +++
 categories = ["automation", "documentation", "programming"]
-date = "2026-10-25T07:16:00+01:00"
+date = "2026-12-23T16:51:00+01:00"
 description = "Vale for spelling and style checking"
 slug = "vale-minimal"
 tags = ["automation", "documentation", "markdown"]
@@ -15,15 +15,22 @@ integration pipelines. This ensures that the prose in every document follows the
 
 A copy of Vale is a single executable file. The project provides versions for Linux, macOS and Microsoft Windows.
 
-You can install Vale on Linux and macOS with [Homebrew](https://brew.sh/). Homebrew always installs the latest version
-of Vale:
+To install Vale on a development system, consider using the package from the
+[npm](https://www.npmjs.com/package/@vale-cli/vale) registry. If you use a package management tool like
+[npm](https://docs.npmjs.com/cli), you can specify which version of Vale to install:
+
+```shell
+npm install -g @vale-cli/vale@3.33.1
+```
+
+You can also install Vale on Linux and macOS with [Homebrew](https://brew.sh/). Homebrew always installs the latest
+version of Vale:
 
 ```shell
 brew install vale
 ```
 
-> The Vale packages for Python and `npm` are not maintained by the project. These packages may provide older versions of
-> Vale.
+> The Vale packages for Python are not maintained by the project. These packages may provide older versions of Vale.
 
 ## Example Configuration Files for Vale
 
