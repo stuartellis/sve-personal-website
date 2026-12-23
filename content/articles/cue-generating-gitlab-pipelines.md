@@ -19,3 +19,9 @@ A copy of CUE is a single executable file. CUE Labs provides
 
 > The project also provides a
 > [Visual Studio Code extension](https://marketplace.visualstudio.com/items?itemName=cuelangorg.vscode-cue) for CUE.
+
+## Resources
+
+- [CUE language documentation](https://cuelang.org/docs/)
+- [Cuetorials](https://cuetorials.com/), tutorials by Hofstadter, Inc.
+- [Documentation for CUE Labs products](https://cue.dev/docs/)
