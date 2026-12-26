@@ -7,4 +7,4 @@ module github.com/stuartellis/sve-personal-website
 
 go 1.26
 
-require github.com/jpanther/congo/v2 v2.13.0 // indirect
+require github.com/jpanther/congo/v2 v2.14.0 // indirect
